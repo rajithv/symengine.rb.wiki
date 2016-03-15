@@ -11,7 +11,7 @@ Ruby Wrappers for SymEngine
 
 ##### 2. Why do you like Ruby, and why do you want to work on SciRuby?
 
-I had my first experience with Ruby couple of years ago, and was amazed with the ease it provides to the programmer with the flexible syntax and the famed pragmatism. Ruby simplifies life for us, who would have otherwise ended with writing complex code for simple tasks. Writing complex code is also fun in its own flavour (such as the code required for this GSoC proposal), but the simplicity enables the spread of the language, enabling multitudes of people to use the language. As a person who comes with a mathematics-oriented background, I understand the importance of the work of SciRuby, enabling science libraries in Ruby itself. Giving something to the Ruby community through the contributions to the SymEngine Ruby Wrapper is my aim in presenting this proposal. 
+I had my first experience with Ruby couple of years ago, and was amazed with the ease it provides to the programmer with the flexible syntax and the famed pragmatism. Ruby simplifies life for us, who would have otherwise ended with writing complex code for simple tasks. Writing complex code is also fun in its own flavour (such as the code required for this proposed GSoC project), but the simplicity enables the spread of the language, enabling multitudes of people to use the language. As a person who comes with a mathematics-oriented background, I understand the importance of the work of SciRuby, enabling science libraries in Ruby itself. Giving something to the Ruby community through the contributions to the SymEngine Ruby Wrapper is my aim in presenting this proposal. 
 
 ##### 3. What do you like about science and why? What area do you like best?
 
@@ -129,56 +129,57 @@ To summarize the steps again during a working week,
 
 #### Week 1 (23rd May - 27th May)
 
-* Complex Numbers
+* Complex Numbers & Floating Points
 
 #### Week 2 (30th May - 3rd June)
 
-* Derivatives
+* Complex Numbers & Floating Points (Continued)
 
 #### Week 3 (6th June - 10th June)
 
-* Expansion 
+* Derivatives, Substitutions, Abs, Series, Polynomials
 
 #### Week 4 (13th June - 17th June)
 
-* Expressions
+* Matrices
 
 #### Week 5 (20th June - 24th June)
 
-* Monomials
+* Matrices (continued)
 * Mid-term evaluation due next week.
   
 #### Week 6 (27th June - 1st July)
 
-* Polynomials
+* Matrices (continued)
 
 #### Week 7 (4th July - 8th July)
 
-* Matrices
-  
+* Parser
+* Latex Printer
+
 #### Week 8 (11th July - 15th July)
 
-* Matrices (continued)
+* Lambdify
 
 #### Week 9 (18th July - 22nd July)
 
-* Matrices (continued)
+* Exception Handling
 
 #### Week 10 (25th July - 29th July)
 
-Rings
+* Exception Handling (Continued)
 
 #### Week 11 (1st August - 5th August)
 
-Series
+* Interfacing with Ruby gmp, mpfr, mpc gems
 
 #### Week 12 (8th August - 12th August)
 
-Diophantine Equations
+* Buffer period for any lagging work
 
 #### Week 13 (15th August - 19th August)
 
-This period will be used to complete any lagging work, and to write examples on IRuby Notebooks.
+* For writing examples on IRuby Notebooks, and other documentation
 
 #### Blog
 
@@ -186,4 +187,4 @@ The weekly progress will be updated in a blog. (This is yet to be setup)
 
 #### Post GSoC
 
-I hope to continue contributing to the SymEngine and the SymEngine Ruby Wrapper in fixing bugs and improving the gem, until I start my higher studies in Spring 2017.
+I hope to continue contributing to the SymEngine and the SymEngine Ruby Wrapper in fixing bugs and improving the gem.
