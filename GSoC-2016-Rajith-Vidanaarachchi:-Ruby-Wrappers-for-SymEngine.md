@@ -69,64 +69,121 @@ I have not taken GSoC projects in the past.
 
 ##### 12. Please **propose a project** you would like to work on. Successful proposals will require advanced planning, communication with the project administrators and mentors, and likely a _great deal_ of research on specific methods for achieving your project goals (e.g., what algorithms will you use? What frameworks?). A good place to start is the [Ideas Page](https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2016-Ideas). You should also consider lurking on our IRC channel (#sciruby on FreeNode). **Participation in listserv discussions is strongly recommended.**
 
+###### Adding Ruby Wrappers for SymEngine
 
+This is the abstract as shown in the [Ideas Page](https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2016-Ideas)
+
+A project started by the SymPy organisation, SymEngine is a standalone fast C++ symbolic manipulation library. It solves mathematical problems the same way a human does, but way more quickly and precisely. The motivation for SymEngine is to develop the Computer Algebra System once in C++ and then use it from other languages rather than doing the same thing all over again for each language that it is required in. The project for Ruby bindings has already been setup at symengine.rb. Few things that the project involves are:
+
+* Extending the C interface of SymEngine library.
+* Wrapping up the C interface for Ruby using Ruby C API, including error handling.
+* Designing the Ruby interface.
+* Integrating IRuby with symengine gem for better printing and writing IRuby notebooks.
+* Integrating the gem with existing gems like gmp, mpfr and mpc.
+* Making the installation of symengine gem easier.
+
+More details on the proposal is given below, after this questionnaire.
 
 ##### 13. Please provide a **specific timeline** for your project from application period until pencils-down. What benchmarks will you set for yourself? The greater the detail on this question and the previous, the better.
 
+A detailed outline of the timeline is given after this questionnaire.
+
 ##### 14. What is one long-term vision for something you'd like scientific software to be able to do.  Think big picture, not necessarily realistic in the short term.
+
+A long term vision for scientific software would be, for scientists to express their ideas with ease at a higher level of abstraction without worrying too much about the low level specifics.
 
 ##### 15. What are your hobbies, aside from coding? **Tell us a little about yourself** that isn't reflected in the rest of your application. What do you want to do with your life (if you have any idea)?
 
-##### 16. What else do you think we should have asked but didn't? **Propose a question of your own and answer it here.**
+Aside from coding, these days I am learning German.
 
-##### **Bonus question:** One aim of the Ruby Science Foundation (SciRuby) is to increase diversity in open source science software development. How do we get more women interested in open source software development and science? How do we get more people from underrepresented groups involved?
+##### 16. **Bonus question:** One aim of the Ruby Science Foundation (SciRuby) is to increase diversity in open source science software development. How do we get more women interested in open source software development and science? How do we get more people from underrepresented groups involved?
 
-A project started by the SymPy organisation, SymEngine is a standalone fast C++ symbolic manipulation library. It solves mathematical problems the same way a human does, but way more quickly and precisely. The motivation for SymEngine is to develop the Computer Algebra System once in C++ and then use it from other languages rather than doing the same thing all over again for each language that it is required in. The project for Ruby bindings has already been setup at symengine.rb. Few things that the project involves are:
-Extending the C interface of SymEngine library.
-Wrapping up the C interface for Ruby using Ruby C API, including error handling.
-Designing the Ruby interface.
-Integrating IRuby with symengine gem for better printing and writing IRuby notebooks.
-Integrating the gem with existing gems like gmp, mpfr and mpc.
-Making the installation of symengine gem easier.
-Recommended skills: You should be comfortable with C/C++ and familiar with Ruby. Refer to the wiki to get started.
-
-### Motivation ###
+I believe the first step for more female and under-represented groups' involvement is to create an environment which welcomes them, to let them get involved in challenging tasks, for them to reach for help when they are stuck, and finally to appreciate their involvement in a more prominent way. 
 
 ### Tools ###
+
+The main tool which will be used in the Ruby C API
   
 
 Timeline (tentative)
 --------------------
 
-#### Week 1  
+#### Pre GSoC
 
-#### Week 2
+I have been working on some PRs already. The first step ahead is to complete the [Ruby Wrappers for the Trigonometric and Hyperbolic Functions](https://github.com/symengine/symengine.rb/pull/23) and to write the necessary tests.
 
-#### Week 3 
+Next, the NTheory CWrappers can be wrapped into Ruby. This too will be done before the GSoC period starts.
 
-#### Week 4
+I am familiar with some members of the SymEngine project, but I will take the opportunity to get to know more people during this period 
 
-#### Week 5
+In the following weeks, the idea is to write the CWrappers in the [SymEngine/symengine](https://github.com/symengine/symengine) project, (including writing the tests), and then writing the Ruby Wrappers with the Ruby C API in the [SymEngine/symengine.rb](https://github.com/symengine/symengine.rb) project (again, including the tests). So for each topic, the actual work will be in four steps. This I plan to spread out through the week, Monday to Thursday, and to keep Friday (and if needed the weekend) for wrapping up each PR, and conflict resolving.
+
+To summarize the steps again during a working week,
+
+* Writing the CWrappers
+* Writing the tests for the CWrappers
+* Writing the Ruby Wrappers
+* Writing the tests for the Ruby Wrappers
+* Wrap up the Pull Request
+* Write weekly blog post
+
+#### Week 1 (23rd May - 27th May)
+
+* Complex Numbers
+
+#### Week 2 (30th May - 3rd June)
+
+* Derivatives
+
+#### Week 3 (6th June - 10th June)
+
+* Expansion 
+
+#### Week 4 (13th June - 17th June)
+
+* Expressions
+
+#### Week 5 (20th June - 24th June)
+
+* Monomials
+* Mid-term evaluation due next week.
   
-#### Week 6
+#### Week 6 (27th June - 1st July)
 
-#### Week 7
+* Polynomials
+
+#### Week 7 (4th July - 8th July)
+
+* Matrices
   
-#### Week 8
+#### Week 8 (11th July - 15th July)
 
-#### Week 9
+* Matrices (continued)
 
-#### Week 10 
+#### Week 9 (18th July - 22nd July)
 
-#### Week 11
+* Matrices (continued)
 
-#### Buffer Period and Week 12 and 13
+#### Week 10 (25th July - 29th July)
 
-#### Note: 
+Rings
 
-Blog
+#### Week 11 (1st August - 5th August)
+
+Series
+
+#### Week 12 (8th August - 12th August)
+
+Diophantine Equations
+
+#### Week 13 (15th August - 19th August)
+
+This period will be used to complete any lagging work, and to write examples on IRuby Notebooks.
+
+#### Blog
+
+The weekly progress will be updated in a blog. (This is yet to be setup)
 
 #### Post GSoC
- 
 
-### References    
+I hope to continue contributing to the SymEngine and the SymEngine Ruby Wrapper in fixing bugs and improving the gem, until I start my higher studies in Spring 2017.
