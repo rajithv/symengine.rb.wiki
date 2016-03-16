@@ -114,7 +114,7 @@ I have been working on some PRs already. The first step ahead is to complete the
 
 Next, the NTheory CWrappers can be wrapped into Ruby. This too will be done before the GSoC period starts.
 
-I am familiar with some members of the SymEngine project, but I will take the opportunity to get to know more people during this period 
+I have got to know some of the contributors of SymEngine, from the PRs and on gitter. I hope to know more above the SymEngine community and to get to know other contributors during the pre-GSoC period.
 
 In the following weeks, the idea is to write the CWrappers in the [SymEngine/symengine](https://github.com/symengine/symengine) project, (including writing the tests), and then writing the Ruby Wrappers with the Ruby C API in the [SymEngine/symengine.rb](https://github.com/symengine/symengine.rb) project (again, including the tests). So for each topic, the actual work will be in four steps. This I plan to spread out through the week, Monday to Thursday, and to keep Friday (and if needed the weekend) for wrapping up each PR, and conflict resolving.
 
