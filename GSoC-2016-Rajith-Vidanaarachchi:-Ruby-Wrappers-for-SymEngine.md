@@ -71,7 +71,7 @@ I have not taken GSoC projects in the past.
 
 ###### Adding Ruby Wrappers for SymEngine
 
-This is the abstract as shown in the [Ideas Page](https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2016-Ideas)
+This is the abstract as shown in the [Ideas Page](https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2016-Ideas#ruby-wrappers-for-symengine)
 
 A project started by the SymPy organisation, SymEngine is a standalone fast C++ symbolic manipulation library. It solves mathematical problems the same way a human does, but way more quickly and precisely. The motivation for SymEngine is to develop the Computer Algebra System once in C++ and then use it from other languages rather than doing the same thing all over again for each language that it is required in. The project for Ruby bindings has already been setup at symengine.rb. Few things that the project involves are:
 
@@ -131,17 +131,67 @@ To summarize the steps again during a working week,
 
 * Complex Numbers & Floating Points
 
+Complex Numbers in the SymEngine can be of three different types.
+
+* Complex Double
+* Complex Int
+* Complex mpc
+
+Apart from wrapping these three different types into Ruby, this part will also include converting between the SymEngine Complex types and the [Ruby Complex types](http://ruby-doc.org/core-1.9.3/Complex.html).
+
+Like wise, for floating point representation there are two types:
+
+* Real Double
+* Real mpfr
+
+These classes will be wrapped during this week of the project, as well as converting between these types and Ruby's Float and BigDecimal data types.
+
 #### Week 2 (30th May - 3rd June)
 
 * Complex Numbers & Floating Points (Continued)
+
+This week will be a continuation from last week. 
 
 #### Week 3 (6th June - 10th June)
 
 * Derivatives, Substitutions, Abs, Series, Polynomials
 
+Under derivatives, the main task will be to wrap the different overloaded `diff` functions given in `derivative.cpp`. The necessary types will also be implemented together with this, together with the class structure.
+
+For Substitutions and Abs, the types together with the class structure will be implemented.
+
+For Series, series method and SeriesCoeffInterface class will be wrapped.
+
+For Polynomials, The UnivariatePolynomial Type together with the class structure will be implemented. Apart from this, functions for adding, subtracting, multiplying and negating univariate polynomials will be wrapped.
+
 #### Week 4 (13th June - 17th June)
 
 * Matrices
+
+Matrices will be a major part of the project, spanning for a three week time period. I expect this part to be challenging and, thus am already reading about possible incorporation of nMatrix into the implementation of SymEngine matrices in Ruby.
+
+Implementing the types for Matrices, Dense Matrices and Sparse Matrices together with the relevant class structure will be a part of this stage.
+
+Functions to be wrapped at this stage include:
+
+* Matrix Constructor
+* Getters and Setters for elements
+* Rank
+* Determinant
+* Inversion
+* Matrix Addition
+* Matrix Multiplication
+* Adding a Scalar
+* Multiplying by a Scalar
+* Transpose
+* Submatrix
+* LU-Factorization
+* LDL-Factorization
+* Jacobian
+* Row/Column Operations
+* Gaussian Elimination
+* Matrix Decomposition
+* NumPy functions
 
 #### Week 5 (20th June - 24th June)
 
