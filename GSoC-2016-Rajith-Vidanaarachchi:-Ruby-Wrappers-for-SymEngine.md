@@ -231,13 +231,21 @@ Though SymEngine throws various exceptions, in Ruby, the engine stalls at any ex
 
 * Interfacing with Ruby gmp, mpfr, mpc gems
 
+GMP is a library for arbitrary precision arithmatics. The ruby gem gmp provides ruby bindings to the GMP library. During this week, interfaces will be created in SymEngine.rb for converting to and from GMP arbitrary precision signed integers, rational numbers and floating point numbers.
+
+MPFR is a library for multiple precision floating point computations with correct rounding. The ruby gem mpfr provides bindings to this C library. As with the gmp, interfaces will be created for converting between SymEngine floating point numbers and mpfr floating point numbers during the course of this week.
+
+MPC is a C library for multiple precision complex number calculations. The ruby gem mpc provides the bindings to this library. Similar to above, interfaces will be created for converting between SymEngine complex number types and mpc complex numbers.
+
 #### Week 12 (8th August - 12th August)
 
 * Buffer period for any lagging work
 
 #### Week 13 (15th August - 19th August)
 
-* For writing examples on IRuby Notebooks, and other documentation
+* For writing examples on IRuby Notebooks.
+
+Working examples are always helpful for the users. Hence, at the end of the project IRuby notebooks will be created with fully functioning examples for each section described above.
 
 #### Blog
 
