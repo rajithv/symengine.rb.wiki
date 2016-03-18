@@ -94,7 +94,7 @@ A long term vision for scientific software would be, for scientists to express t
 
 ##### 15. What are your hobbies, aside from coding? **Tell us a little about yourself** that isn't reflected in the rest of your application. What do you want to do with your life (if you have any idea)?
 
-Aside from coding, these days I am learning German.
+Aside from coding, these days I am learning German. I believe life is to be lived to the full, with self-satisfaction and service to the society.
 
 ##### 16. **Bonus question:** One aim of the Ruby Science Foundation (SciRuby) is to increase diversity in open source science software development. How do we get more women interested in open source software development and science? How do we get more people from underrepresented groups involved?
 
@@ -205,15 +205,23 @@ Functions to be wrapped at this stage include:
 #### Week 7 (4th July - 8th July)
 
 * Parser
-* Latex Printer
+* LaTex Printer
+
+The parser is used to parse SymEngine expressions in string format into Basic objects. This is already written in the SymEngine, and needs to be wrapped into C, and then into Ruby.
+
+The LaTex Printer will be a new component, which will output LaTex strings for the expressions in SymEngine formats. The user interface for this functionality would be a function which accepts a Basic object and returns a string, which is LaTex compliant.
 
 #### Week 8 (11th July - 15th July)
 
 * Lambdify
 
+This module would provide convenient functions to transform SymEngine expressions to lambda functions which can be used to calculate numerical values very fast. In Ruby lambda functions are objects. So, after completing this section, it should be able to call Lambdify with a SymEngine expression which returns a Lambda function for that expression. The said lambda function should take as parameters, the values for variables and return the numerical value.
+
 #### Week 9 (18th July - 22nd July)
 
 * Exception Handling
+
+Though SymEngine throws various exceptions, in Ruby, the engine stalls at any exception/error sans feedback. The task under this section is to capture the thrown errors from SymEngine, and to display them in Ruby. Although it is too early to predict the exact approach for Exception Handling, it will definitely contain creating the Exception Class structure within Ruby, identifying the exception thrown during the C call, and finally throwing the relevant exception at the Ruby level.
 
 #### Week 10 (25th July - 29th July)
 
